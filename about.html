@@ -6,6 +6,9 @@ permalink: /about/
 description: Experience, education and skills of Milen Kraev — project and product delivery lead in payments and fintech.
 lead: Delivery-focused lead with 10+ years managing complex technology and transformation programmes across banking, payments and fintech.
 ---
+{% if site.open_to_work.enabled %}
+<p class="availability"><span class="dot dot-green"></span>{{ site.open_to_work.note }}</p>
+{% endif %}
 <div class="cv">
   <div class="cv-main">
     <section class="cv-section">
@@ -30,6 +33,13 @@ lead: Delivery-focused lead with 10+ years managing complex technology and trans
 
     <section class="cv-section">
       <h2>Experience</h2>
+      <div class="highlight highlight-feature">
+        <p class="feature-figure"><strong>20M+</strong> cards shipped</p>
+        <div>
+          <h3>Card issuing for German banks</h3>
+          <p>Led programme management and shipment of a high-volume card issuing programme for large German banks, working with Visa and Mastercard at Worldline.</p>
+        </div>
+      </div>
       <ol class="timeline">
         {% for job in site.data.experience %}
         <li class="timeline-item">

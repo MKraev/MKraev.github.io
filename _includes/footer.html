@@ -9,6 +9,7 @@
     </div>
     <div class="footer-links">
       {% include social-links.html %}
+      {% if site.advisory.url %}<a href="{{ site.advisory.url }}" target="_blank" rel="noopener">{{ site.advisory.name }}</a>{% endif %}
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
     </div>
   </div>

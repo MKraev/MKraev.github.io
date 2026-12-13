@@ -33,18 +33,21 @@ author:
   photo: /assets/img/profile.jpg   # square; replace the file with a larger one (~600x600) for sharper display
   cv: ""            # e.g. /assets/files/Milen_Kraev_Resume.pdf
 
-# Status badges shown on the home page. Set enabled: false to hide.
+# Availability line at the top of the About page.
+# Set enabled: false when you are no longer looking.
 open_to_work:
   enabled: true
-  note: Open to senior delivery, programme and product leadership roles
-freelance:
-  enabled: true
-  note: Available for selected consulting engagements
+  note: Open to senior delivery, programme and product leadership roles in payments and fintech.
 
-# When you register a company, fill this in — it appears in the footer
-# and on the Services page.
+# Consulting and interim work run through the business site. Its link appears on
+# the home page, the Services and Contact pages and in the footer.
+advisory:
+  name: Kraev Advisory
+  url: https://mkraev.github.io/kraev-advisory/
+
+# When the company is registered, fill this in: it appears in the footer.
 business:
-  name: ""          # e.g. "Kraev Consulting Ltd."
+  name: ""          # e.g. "Kraev Advisory Ltd."
   registration: ""  # e.g. "EIK 123456789, VAT BG123456789"
 
 # Social card / SEO

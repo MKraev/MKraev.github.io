@@ -1,6 +1,7 @@
 # milen-kraev-site
 
-Personal website and blog of Milen Kraev: CV, research, consulting services and blog.
+Personal website and blog of Milen Kraev: CV, research and blog. Consulting runs through the separate
+business site, Kraev Advisory (its link is `advisory.url` in `_config.yml`).
 Built with [Jekyll](https://jekyllrb.com/) and hosted for free on **GitHub Pages**. GitHub builds the site
 itself, so you don't need to install anything on your computer to publish.
 
@@ -8,15 +9,14 @@ itself, so you don't need to install anything on your computer to publish.
 
 | What                         | Where                                  |
 |------------------------------|----------------------------------------|
-| Name, links, status badges   | `_config.yml`                          |
+| Name, links, availability    | `_config.yml`                          |
 | Work history                 | `_data/experience.yml`                 |
 | Education / skills           | `_data/education.yml`, `_data/skills.yml` |
 | Publications                 | `_data/publications.yml`               |
-| Consulting offers            | `_data/services.yml`                   |
 | Menu                         | `_data/nav.yml`                        |
 | Blog posts (Markdown)        | `_posts/YYYY-MM-DD-title.md`           |
 | Post template                | `_drafts/post-template.md`             |
-| Pages                        | `index.html`, `about.html`, `research.html`, `services.html`, `contact.html`, `blog/index.html` |
+| Pages                        | `index.html`, `about.html`, `research.html`, `services.html` (redirect note to Kraev Advisory), `contact.html`, `blog/index.html` |
 | Photo, CV PDF, images        | `assets/img/`, `assets/files/`         |
 | Styles / script              | `assets/css/style.css`, `assets/js/main.js` |
 
@@ -59,9 +59,8 @@ itself, so you don't need to install anything on your computer to publish.
   You can do this directly on github.com (Add file → Create new file) with no local tools.
 - **Add a photo:** save a square photo as `assets/img/profile.jpg` and set `author.photo: /assets/img/profile.jpg`.
 - **Add a downloadable CV:** put the PDF in `assets/files/` and set `author.cv: /assets/files/Milen_Kraev_Resume.pdf`.
-- **Job search on/off:** `open_to_work.enabled: true/false` in `_config.yml` (same for `freelance`).
-- **Company:** when you register one, fill in `business.name` / `business.registration`. It appears in the footer
-  and on the Services page.
+- **Job search on/off:** `open_to_work.enabled: true/false` in `_config.yml`. It shows the availability line on the About page.
+- **Company:** when you register one, fill in `business.name` / `business.registration`. It appears in the footer.
 - **Printable CV:** open `/about/` and press *Print this page*. The print styles hide navigation and buttons.
 
 ## Local preview (optional)
